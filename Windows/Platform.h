@@ -45,10 +45,8 @@
 #define __long_long long long
 
 #ifdef _X86_
-#define __addr_bits 32
 #define __addr_t unsigned long
 #else
-#define __addr_bits 64
 #define __addr_t unsigned long long
 #endif
 
