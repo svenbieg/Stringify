@@ -48,7 +48,6 @@ s_Tasks.remove(m_Id);
 
 VOID Task::Cancel()
 {
-WriteLock lock(m_Mutex);
 if(m_Thread==NULL)
 	return;
 Cancelled=true;
@@ -69,18 +68,6 @@ s_Tasks.try_get(id, &task);
 return task;
 }
 
-Handle<Object> Task::GetResult()
-{
-Task::ThrowIfMain();
-WriteLock lock(m_Mutex);
-if(m_Thread==NULL)
-	return Result;
-if(m_Status!=Status::Pending)
-	return Result;
-m_Done.Wait(lock);
-return Result;
-}
-
 VOID Task::Sleep(UINT ms)
 {
 Task::ThrowIfMain();
@@ -92,18 +79,6 @@ VOID Task::SleepMicroseconds(UINT us)
 Task::ThrowIfMain();
 }
 
-Status Task::Wait()
-{
-Task::ThrowIfMain();
-WriteLock lock(m_Mutex);
-if(m_Thread==NULL)
-	return m_Status;
-if(m_Status!=Status::Pending)
-	return m_Status;
-m_Done.Wait(lock);
-return m_Status;
-}
-
 
 //============================
 // Con-/Destructors Protected
@@ -113,7 +88,7 @@ Task::Task(Handle<String>&& name, UINT stack_size):
 Cancelled(false),
 m_Id(0),
 m_Name(std::move(name)),
-m_Status(Status::Pending),
+m_Status(Status::Success),
 m_Then(nullptr),
 m_This(this),
 m_Thread(NULL)
@@ -155,15 +130,20 @@ catch(Exception& e)
 	{
 	status=e.GetStatus();
 	}
-WriteLock lock(task->m_Mutex);
+catch(Status s)
+	{
+	status=s;
+	}
+catch(...)
+	{
+	status=Status::Error;
+	}
 task->m_Status=status;
-task->m_Done.Trigger();
 if(task->m_Then)
 	{
 	DispatchedQueue::Append(task->m_Then);
 	task->m_Then=nullptr;
 	}
-lock.Unlock();
 task=nullptr;
 return 0;
 }

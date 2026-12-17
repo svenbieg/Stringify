@@ -43,7 +43,6 @@ public:
 	template <class _owner_t, class _lambda_t> static Handle<Task> Create(_owner_t* Owner, _lambda_t&& Lambda, Handle<String> Name="task", UINT StackSize=MemoryHelper::PAGE_SIZE);
 	static Handle<Task> Get();
 	inline HANDLE GetHandle()const { return m_Thread; }
-	Handle<Object> GetResult();
 	inline Status GetStatus()const { return m_Status; }
 	static inline BOOL IsMainTask() { return Get()==nullptr; }
 	Handle<Object> Result;
@@ -80,7 +79,6 @@ public:
 		if(Get()==nullptr)
 			throw InvalidContextException();
 		}
-	Status Wait();
 
 protected:
 	// Con-/Destructors
@@ -90,9 +88,7 @@ private:
 	// Common
 	static VOID RunDeferred(Handle<Task> Task);
 	static DWORD WINAPI TaskProc(VOID* Param);
-	Signal m_Done;
 	DWORD m_Id;
-	Mutex m_Mutex;
 	Handle<String> m_Name;
 	Status m_Status;
 	DispatchedHandler* m_Then;
