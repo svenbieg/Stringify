@@ -71,6 +71,7 @@
       <Filter>Culture</Filter>
     </ClCompile>
     <ClCompile Include="$(MSBuildThisFileDirectory)Environment.cpp" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)DebugHelper.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="$(MSBuildThisFileDirectory)ComPointer.h" />
@@ -179,6 +180,7 @@
       <Filter>Culture</Filter>
     </ClInclude>
     <ClInclude Include="$(MSBuildThisFileDirectory)Environment.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)DebugHelper.h" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Configuration">
