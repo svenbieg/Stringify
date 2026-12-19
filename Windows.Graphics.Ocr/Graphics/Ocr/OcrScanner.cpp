@@ -32,8 +32,7 @@ using namespace Windows::Storage::Streams;
 // Namespace
 //===========
 
-namespace Graphics {
-	namespace Ocr {
+namespace Graphics::Ocr {
 
 
 //========
@@ -66,4 +65,4 @@ for(auto const& line: result.Lines())
 return ocr_result;
 }
 
-}}
+}

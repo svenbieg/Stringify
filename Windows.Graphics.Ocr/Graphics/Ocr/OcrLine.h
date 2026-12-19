@@ -17,8 +17,7 @@
 // Namespace
 //===========
 
-namespace Graphics {
-	namespace Ocr {
+namespace Graphics::Ocr {
 
 
 //==========
@@ -48,4 +47,4 @@ private:
 		}
 };
 
-}}
+}

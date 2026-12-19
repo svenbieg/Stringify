@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace Graphics {
-	namespace Ocr {
+namespace Graphics::Ocr {
 
 
 //=============
@@ -31,4 +30,4 @@ public:
 	static Handle<OcrResult> ScanImage(Handle<String> Path);
 };
 
-}}
+}
