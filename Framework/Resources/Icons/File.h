@@ -17,8 +17,7 @@
 // Namespace
 //===========
 
-namespace Resources {
-	namespace Icons {
+namespace Resources::Icons {
 
 
 //========
@@ -53,4 +52,4 @@ const ICON ICO_FILE_SAVE[]=
 	{ 0, nullptr }
 	};
 
-}}
+}

@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Input {
+namespace UI::Input {
 
 
 //==========
@@ -134,4 +133,4 @@ if(!c)
 return c;
 }
 
-}}
+}

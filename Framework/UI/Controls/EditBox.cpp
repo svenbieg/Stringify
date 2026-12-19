@@ -18,8 +18,7 @@ using namespace Graphics;
 // Common
 //========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //========
@@ -106,4 +105,4 @@ VOID EditBox::OnTextChanged(Handle<String> text)
 m_Input->SetText(text);
 }
 
-}}
+}

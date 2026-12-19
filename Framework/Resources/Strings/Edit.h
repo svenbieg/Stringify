@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace Resources {
-	namespace Strings {
+namespace Resources::Strings {
 
 
 //========
@@ -59,4 +58,4 @@ const STRING STR_MM_EDIT_SELECT_ALL[]=
 	{ LNG::None, nullptr }
 	};
 
-}}
+}

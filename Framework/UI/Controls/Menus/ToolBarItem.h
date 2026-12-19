@@ -18,9 +18,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //======================
@@ -70,4 +68,4 @@ private:
 	Handle<Bitmap> m_IconDisabled;
 };
 
-}}}
+}

@@ -16,8 +16,7 @@ using namespace Graphics;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //==================
@@ -318,4 +317,4 @@ if(m_Clock)
 m_Step=0;
 }
 
-}}
+}

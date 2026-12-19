@@ -18,8 +18,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //=========
@@ -100,4 +99,4 @@ private:
 	INT m_Step;
 };
 
-}}
+}

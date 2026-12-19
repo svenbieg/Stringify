@@ -18,8 +18,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //===========
@@ -45,4 +44,4 @@ private:
 	Handle<TextBox> m_TextBox;
 };
 
-}}
+}

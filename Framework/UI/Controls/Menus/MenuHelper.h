@@ -16,9 +16,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //=============
@@ -38,4 +36,4 @@ public:
 	static Handle<String> GetText(LPCTSTR Text);
 };
 
-}}}
+}

@@ -18,9 +18,7 @@ using namespace UI::Input;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //========
@@ -79,4 +77,4 @@ m_Control(control),
 m_Menu(menu)
 {}
 
-}}}
+}

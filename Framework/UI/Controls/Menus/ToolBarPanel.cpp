@@ -18,9 +18,7 @@ using namespace Culture;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //========
@@ -52,4 +50,4 @@ StackPanel(parent)
 Padding.Set(8, 0, 0, 0);
 }
 
-}}}
+}

@@ -26,9 +26,7 @@ using namespace UI::Input;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //========
@@ -363,4 +361,4 @@ m_Timer=nullptr;
 Expand(FocusReason::Pointer);
 }
 
-}}}
+}

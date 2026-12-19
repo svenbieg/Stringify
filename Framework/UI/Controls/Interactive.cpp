@@ -19,8 +19,7 @@ using namespace Graphics;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //==================
@@ -292,4 +291,4 @@ if(clicked)
 
 Interactive* Interactive::s_PointerFocus=nullptr;
 
-}}
+}

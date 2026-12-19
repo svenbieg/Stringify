@@ -18,9 +18,7 @@ using namespace Graphics;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //========
@@ -169,4 +167,4 @@ if(popup)
 Exit(reason);
 }
 
-}}}
+}

@@ -21,9 +21,7 @@ using namespace Graphics;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //========
@@ -105,4 +103,4 @@ VOID ToolBarItem::OnClicked()
 DispatchedQueue::Append(this, &ToolBarItem::DoClick);
 }
 
-}}}
+}

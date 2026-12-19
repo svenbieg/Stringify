@@ -9,8 +9,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //==========================
@@ -36,4 +35,4 @@ VOID ComboBox::OnButtonClick()
 {
 }
 
-}}
+}

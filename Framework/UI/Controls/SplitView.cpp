@@ -16,8 +16,7 @@ using namespace Graphics;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //========
@@ -155,4 +154,4 @@ ReleasePointer();
 args->Handled=true;
 }
 
-}}
+}

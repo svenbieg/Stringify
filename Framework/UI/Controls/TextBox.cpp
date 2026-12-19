@@ -16,8 +16,7 @@ using namespace Graphics;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //========
@@ -121,4 +120,4 @@ VOID TextBox::OnReadOnlyChanged(BOOL read_only)
 m_Input->ReadOnly=read_only;
 }
 
-}}
+}

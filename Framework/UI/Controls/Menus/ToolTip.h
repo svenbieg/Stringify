@@ -20,9 +20,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //==========
@@ -65,4 +63,4 @@ private:
 	Handle<Timer> m_Timer;
 };
 
-}}}
+}

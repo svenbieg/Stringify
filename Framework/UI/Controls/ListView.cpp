@@ -16,8 +16,7 @@ using namespace Graphics;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //========
@@ -188,4 +187,4 @@ VOID ListView::OnSourceChanged()
 Invalidate(true);
 }
 
-}}
+}

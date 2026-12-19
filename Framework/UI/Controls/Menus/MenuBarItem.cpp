@@ -20,9 +20,7 @@ using namespace Graphics;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //========
@@ -195,4 +193,4 @@ VOID MenuBarItem::OnPointerEntered()
 m_Menu->Select(this, FocusReason::Pointer);
 }
 
-}}}
+}

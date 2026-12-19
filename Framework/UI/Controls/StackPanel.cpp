@@ -9,8 +9,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //========
@@ -144,4 +143,4 @@ AlignChildren(Alignment::Default),
 m_Orientation(orientation)
 {}
 
-}}
+}

@@ -18,8 +18,7 @@ using namespace Graphics;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //========
@@ -89,4 +88,4 @@ if(!link)
 Environment::Open(link);
 }
 
-}}
+}

@@ -17,8 +17,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Input {
+namespace UI::Input {
 
 
 //=======
@@ -77,4 +76,4 @@ private:
 		{}
 };
 
-}}
+}

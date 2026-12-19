@@ -17,9 +17,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //======================
@@ -72,4 +70,4 @@ private:
 	VOID OnPointerEntered();
 };
 
-}}}
+}

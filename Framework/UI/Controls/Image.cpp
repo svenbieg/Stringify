@@ -9,8 +9,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //========
@@ -90,4 +89,4 @@ VOID Image::OnSourceChanged(Handle<Bitmap> source)
 Invalidate(true);
 }
 
-}}
+}

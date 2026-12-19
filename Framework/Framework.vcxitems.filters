@@ -329,9 +329,6 @@
     <ClInclude Include="$(MSBuildThisFileDirectory)UI\Controls\ListView.h">
       <Filter>UI\Controls</Filter>
     </ClInclude>
-    <ClInclude Include="$(MSBuildThisFileDirectory)Resources\Icons\Menu.h">
-      <Filter>Resources\Icons</Filter>
-    </ClInclude>
     <ClInclude Include="$(MSBuildThisFileDirectory)UI\Controls\Image.h">
       <Filter>UI\Controls</Filter>
     </ClInclude>

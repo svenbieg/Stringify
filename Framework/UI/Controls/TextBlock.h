@@ -17,8 +17,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //============
@@ -55,4 +54,4 @@ private:
 	VOID OnTextChanged(Handle<String> Text);
 };
 
-}}
+}

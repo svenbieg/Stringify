@@ -9,8 +9,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //========
@@ -371,4 +370,4 @@ SetOffsets(m_Columns, Padding.Left);
 SetOffsets(m_Rows, Padding.Top);
 }
 
-}}
+}

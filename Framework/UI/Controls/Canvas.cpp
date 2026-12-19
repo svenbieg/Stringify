@@ -9,8 +9,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //========
@@ -42,4 +41,4 @@ FLOAT scale=GetScaleFactor();
 return size.Max(MinSize*scale);
 }
 
-}}
+}

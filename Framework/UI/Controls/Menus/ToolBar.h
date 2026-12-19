@@ -17,9 +17,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //==========
@@ -43,4 +41,4 @@ private:
 	ToolBar(Window* Parent);
 };
 
-}}}
+}

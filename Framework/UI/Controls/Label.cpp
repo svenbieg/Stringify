@@ -9,8 +9,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //==================
@@ -49,4 +48,4 @@ VOID Label::OnVariableChanged()
 Text=m_Variable->ToString();
 }
 
-}}
+}

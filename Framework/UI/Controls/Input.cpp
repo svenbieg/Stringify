@@ -27,8 +27,7 @@ using namespace UI::Controls::Menus;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //==================
@@ -1097,4 +1096,4 @@ DispatchedQueue::Append(this, &Input::NotifySelectionChanged);
 
 Input* Input::s_Current=nullptr;
 
-}}
+}

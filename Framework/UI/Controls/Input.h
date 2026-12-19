@@ -22,8 +22,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //=======
@@ -134,4 +133,4 @@ private:
 	static Input* s_Current;
 };
 
-}}
+}

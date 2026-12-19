@@ -20,9 +20,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //======================
@@ -68,4 +66,4 @@ private:
 	Handle<Popup> m_Popup;
 };
 
-}}}
+}

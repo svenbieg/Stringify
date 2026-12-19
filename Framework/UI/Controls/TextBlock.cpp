@@ -9,8 +9,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //========
@@ -79,4 +78,4 @@ VOID TextBlock::OnTextChanged(Handle<String> text)
 Invalidate(true);
 }
 
-}}
+}

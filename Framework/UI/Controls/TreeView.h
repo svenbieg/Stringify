@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //===========
@@ -41,4 +40,4 @@ protected:
 	TreeView(Window* Parent);
 };
 
-}}
+}

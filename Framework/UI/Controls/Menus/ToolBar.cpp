@@ -9,9 +9,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //========
@@ -34,4 +32,4 @@ WrapPanel(parent)
 Padding.Set(-6, 0, 0, 0);
 }
 
-}}}
+}

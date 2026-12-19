@@ -20,9 +20,7 @@ using namespace UI::Input;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //==================
@@ -120,4 +118,4 @@ else
 args->Handled=true;
 }
 
-}}}
+}

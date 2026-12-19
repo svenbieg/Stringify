@@ -17,8 +17,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //============
@@ -78,4 +77,4 @@ private:
 	FLOAT m_Zoom;
 };
 
-}}
+}

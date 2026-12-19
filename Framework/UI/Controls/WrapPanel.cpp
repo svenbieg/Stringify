@@ -9,8 +9,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //========
@@ -56,4 +55,4 @@ for(auto it=Children->Begin(); it->HasCurrent(); it->MoveNext())
 	}
 }
 
-}}
+}

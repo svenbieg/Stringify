@@ -18,9 +18,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //======
@@ -79,4 +77,4 @@ protected:
 	static Menu* s_Current;
 };
 
-}}}
+}

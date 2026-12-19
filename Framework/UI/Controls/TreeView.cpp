@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //============================
@@ -30,4 +29,4 @@ ScrollBox(parent)
 Panel::Create(Body);
 }
 
-}}
+}

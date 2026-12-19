@@ -22,9 +22,7 @@ using namespace Resources::Strings;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //==========================
@@ -55,4 +53,4 @@ Paste->Clicked.Add(app, &Application::EditPaste);
 Paste->Icon=Icon::Create(ICO_EDIT_PASTE);
 }
 
-}}}
+}

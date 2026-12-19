@@ -16,9 +16,7 @@ using namespace Graphics;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //========
@@ -86,4 +84,4 @@ auto label=String::Create(len, text);
 return label->Replace("&", "");
 }
 
-}}}
+}

@@ -9,8 +9,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //========
@@ -126,4 +125,4 @@ VOID Group::OnTitleChanged()
 Invalidate(true);
 }
 
-}}
+}

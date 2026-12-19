@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Input {
+namespace UI::Input {
 
 
 //=============
@@ -137,4 +136,4 @@ OE=0xC0,
 VirtualKey VirtualKeyFromString(LPCSTR String);
 CHAR VirtualKeyToChar(VirtualKey Key, BOOL Shift=false, BOOL Control=false);
 
-}}
+}

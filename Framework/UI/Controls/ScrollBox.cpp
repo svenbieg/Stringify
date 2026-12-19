@@ -20,8 +20,7 @@ using namespace UI::Input;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //========
@@ -440,4 +439,4 @@ else
 Zoom(zoom);
 }
 
-}}
+}

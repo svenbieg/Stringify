@@ -74,7 +74,6 @@
     <ClInclude Include="$(MSBuildThisFileDirectory)Resources\Bitmaps\File.h" />
     <ClInclude Include="$(MSBuildThisFileDirectory)Resources\Icons\Edit.h" />
     <ClInclude Include="$(MSBuildThisFileDirectory)Resources\Icons\File.h" />
-    <ClInclude Include="$(MSBuildThisFileDirectory)Resources\Icons\Menu.h" />
     <ClInclude Include="$(MSBuildThisFileDirectory)Resources\Strings\Edit.h" />
     <ClInclude Include="$(MSBuildThisFileDirectory)UI\Alignment.h" />
     <ClInclude Include="$(MSBuildThisFileDirectory)UI\Application.h" />

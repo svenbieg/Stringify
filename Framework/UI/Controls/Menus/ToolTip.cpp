@@ -20,9 +20,7 @@ using namespace Concurrency;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //==================
@@ -122,4 +120,4 @@ Graphics::POINT pt(rc_control.Left, rc_control.Bottom);
 m_Panel->SetPosition(pt);
 }
 
-}}}
+}

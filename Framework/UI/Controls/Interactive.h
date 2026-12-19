@@ -19,8 +19,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //==============
@@ -113,4 +112,4 @@ private:
 	static Interactive* s_PointerFocus;
 };
 
-}}
+}

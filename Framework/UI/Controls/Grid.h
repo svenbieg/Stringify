@@ -19,8 +19,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //======================
@@ -170,4 +169,4 @@ private:
 	GridSizeList m_Rows;
 };
 
-}}
+}

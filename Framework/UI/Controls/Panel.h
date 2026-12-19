@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //=======
@@ -50,4 +49,4 @@ private:
 	VOID OnBorderChanged();
 };
 
-}}
+}

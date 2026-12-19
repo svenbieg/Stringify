@@ -9,9 +9,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
-		namespace Menus {
+namespace UI::Controls::Menus {
 
 
 //========
@@ -202,4 +200,4 @@ m_Selected(nullptr)
 
 Menu* Menu::s_Current=nullptr;
 
-}}}
+}

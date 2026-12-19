@@ -19,8 +19,7 @@ using namespace UI::Input;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Input {
+namespace UI::Input {
 
 
 //========
@@ -73,4 +72,4 @@ if(!code)
 return code|(UINT)flags;
 }
 
-}}
+}

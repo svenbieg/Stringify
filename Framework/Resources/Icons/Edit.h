@@ -17,8 +17,7 @@
 // Namespace
 //===========
 
-namespace Resources {
-	namespace Icons {
+namespace Resources::Icons {
 
 
 //========
@@ -60,4 +59,4 @@ const ICON ICO_EDIT_SELECT_ALL[]=
 	{ 0, nullptr }
 	};
 
-}}
+}

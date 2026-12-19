@@ -16,8 +16,7 @@ using namespace Graphics;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //========
@@ -40,4 +39,4 @@ Panel(parent)
 MinSize.Set(0, 14);
 }
 
-}}
+}

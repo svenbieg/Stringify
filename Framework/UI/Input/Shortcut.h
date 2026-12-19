@@ -17,8 +17,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Input {
+namespace UI::Input {
 
 
 //=======
@@ -45,4 +44,4 @@ public:
 	static UINT FromString(Handle<String> Text);
 };
 
-}}
+}

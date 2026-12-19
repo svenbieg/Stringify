@@ -17,8 +17,7 @@
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //===========
@@ -56,4 +55,4 @@ private:
 	Orientation m_Orientation;
 };
 
-}}
+}
