@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace Network {
-	namespace Tls {
+namespace Network::Tls {
 
 
 //============
@@ -51,4 +50,4 @@ private:
 	SOCKET m_Socket;
 };
 
-}}
+}

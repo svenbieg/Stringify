@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace Network {
-	namespace Udp {
+namespace Network::Udp {
 
 
 //=============
@@ -49,4 +48,4 @@ private:
 	IP_ADDR m_From;
 };
 
-}}
+}

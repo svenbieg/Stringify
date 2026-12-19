@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace Network {
-	namespace Ip {
+namespace Network::Ip {
 
 
 //======
@@ -47,4 +46,4 @@ public:
 	static Handle<String> ToString(IP_ADDR Address);
 };
 
-}}
+}

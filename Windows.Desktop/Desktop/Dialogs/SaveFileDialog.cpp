@@ -25,8 +25,7 @@ using namespace UI;
 // Namespace
 //===========
 
-namespace Desktop {
-	namespace Dialogs {
+namespace Desktop::Dialogs {
 
 
 //========
@@ -72,4 +71,4 @@ if(ofn.nFilterIndex>0)
 return String::Create(file_path);
 }
 
-}}
+}

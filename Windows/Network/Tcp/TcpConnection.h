@@ -18,8 +18,7 @@
 // Namespace
 //===========
 
-namespace Network {
-	namespace Tcp {
+namespace Network::Tcp {
 
 
 //======================
@@ -70,4 +69,4 @@ private:
 	SOCKET m_Socket;
 };
 
-}}
+}

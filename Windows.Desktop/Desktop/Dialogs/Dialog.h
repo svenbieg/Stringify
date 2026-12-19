@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace Desktop {
-	namespace Dialogs {
+namespace Desktop::Dialogs {
 
 
 //========
@@ -40,7 +39,7 @@ protected:
 private:
 	// Common
 	VOID Center();
-	Status m_Status;
+	BOOL m_Visible;
 };
 
-}}
+}

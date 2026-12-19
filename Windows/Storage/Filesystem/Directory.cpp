@@ -20,8 +20,7 @@ using namespace Concurrency;
 // Namespace
 //===========
 
-namespace Storage {
-	namespace Filesystem {
+namespace Storage::Filesystem {
 
 
 //==================
@@ -176,4 +175,4 @@ else
 return true;
 }
 
-}}
+}

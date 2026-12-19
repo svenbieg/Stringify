@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace Desktop {
-	namespace Dialogs {
+namespace Desktop::Dialogs {
 
 
 //=============
@@ -41,4 +40,4 @@ private:
 	static INT Show(LPCTSTR Title, LPCTSTR Message, UINT Type);
 };
 
-}}
+}

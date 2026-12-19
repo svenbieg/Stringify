@@ -9,8 +9,7 @@
 // Namespace
 //===========
 
-namespace Devices {
-	namespace Timers {
+namespace Devices::Timers {
 
 
 //========
@@ -32,4 +31,4 @@ QueryPerformanceCounter(&time);
 return time.QuadPart/ticks.QuadPart;
 }
 
-}}
+}

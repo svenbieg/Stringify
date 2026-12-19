@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace Devices {
-	namespace Timers {
+namespace Devices::Timers {
 
 
 //==============
@@ -32,4 +31,4 @@ public:
 	static UINT64 Microseconds();
 };
 
-}}
+}

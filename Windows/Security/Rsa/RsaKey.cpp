@@ -18,8 +18,7 @@
 // Namespace
 //===========
 
-namespace Security {
-	namespace Rsa {
+namespace Security::Rsa {
 
 
 //==================
@@ -98,4 +97,4 @@ BCryptDestroyHash(hash);
 return BCRYPT_SUCCESS(status);
 }
 
-}}
+}

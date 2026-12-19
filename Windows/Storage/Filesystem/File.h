@@ -18,8 +18,7 @@
 // Namespace
 //===========
 
-namespace Storage {
-	namespace Filesystem {
+namespace Storage::Filesystem {
 
 
 //======
@@ -72,4 +71,4 @@ private:
 	UINT64 m_Position;
 };
 
-}}
+}

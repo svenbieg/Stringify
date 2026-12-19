@@ -20,8 +20,7 @@
 // Namespace
 //===========
 
-namespace Graphics {
-	namespace Direct2D {
+namespace Graphics::Direct2D {
 
 
 //========
@@ -66,4 +65,4 @@ hr=D2D1CreateFactory(D2D1_FACTORY_TYPE_SINGLE_THREADED, __uuidof(ID2D1Factory), 
 ErrorHelper::ThrowIfFailed(hr);
 }
 
-}}
+}

@@ -17,8 +17,7 @@
 // Namespace
 //===========
 
-namespace Storage {
-	namespace Filesystem {
+namespace Storage::Filesystem {
 
 
 //======================
@@ -92,4 +91,4 @@ private:
 	HANDLE m_Find;
 };
 
-}}
+}

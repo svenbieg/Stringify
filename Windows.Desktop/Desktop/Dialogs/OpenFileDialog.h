@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace Desktop {
-	namespace Dialogs {
+namespace Desktop::Dialogs {
 
 
 //===========
@@ -34,4 +33,4 @@ public:
 	static Handle<String> Show(Handle<String> Path, Handle<Sentence> Title=nullptr, Handle<Sentence> Filter=nullptr);
 };
 
-}}
+}

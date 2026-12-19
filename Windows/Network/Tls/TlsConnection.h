@@ -19,8 +19,7 @@
 // Namespace
 //===========
 
-namespace Network {
-	namespace Tls {
+namespace Network::Tls {
 
 
 //======================
@@ -87,4 +86,4 @@ private:
 	SecPkgContext_StreamSizes m_StreamSizes;
 };
 
-}}
+}

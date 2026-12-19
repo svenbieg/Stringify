@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace Security {
-	namespace Rsa {
+namespace Security::Rsa {
 
 
 //=========
@@ -43,4 +42,4 @@ private:
 	BCRYPT_KEY_HANDLE m_Key;
 };
 
-}}
+}

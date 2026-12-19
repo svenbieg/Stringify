@@ -9,8 +9,7 @@
 // Namespace
 //===========
 
-namespace Network {
-	namespace Ip {
+namespace Network::Ip {
 
 
 //========
@@ -56,4 +55,4 @@ UINT a3=ptr[3];
 return String::Create("%u.%u.%u.%u", a0, a1, a2, a3);
 }
 
-}}
+}

@@ -16,8 +16,7 @@ using namespace Network::Ip;
 // Namespace
 //===========
 
-namespace Network {
-	namespace Udp {
+namespace Network::Udp {
 
 
 //========
@@ -50,4 +49,4 @@ VOID UdpSocket::Send(IP_ADDR to, WORD port, Handle<UdpMessage> msg)
 UdpSocket::UdpSocket()
 {}
 
-}}
+}

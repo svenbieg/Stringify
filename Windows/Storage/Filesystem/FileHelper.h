@@ -25,8 +25,7 @@
 // Namespace
 //===========
 
-namespace Storage {
-	namespace Filesystem {
+namespace Storage::Filesystem {
 
 
 //========
@@ -52,4 +51,4 @@ public:
 	static BOOL IsAccessReadOnly(UINT Access);
 };
 
-}}
+}

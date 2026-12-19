@@ -18,8 +18,7 @@ using namespace Culture;
 // Namespace
 //===========
 
-namespace Desktop {
-	namespace Dialogs {
+namespace Desktop::Dialogs {
 
 
 //========
@@ -66,4 +65,4 @@ builder.Append('\0');
 return builder.ToString();
 }
 
-}}
+}

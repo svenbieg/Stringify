@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace Desktop {
-	namespace Dialogs {
+namespace Desktop::Dialogs {
 
 
 //========
@@ -35,4 +34,4 @@ public:
 	static Handle<String> FilterFromSentence(Handle<Sentence> Sentence);
 };
 
-}}
+}

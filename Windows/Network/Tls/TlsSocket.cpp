@@ -20,8 +20,7 @@
 // Namespace
 //===========
 
-namespace Network {
-	namespace Tls {
+namespace Network::Tls {
 
 
 //========
@@ -100,4 +99,4 @@ TlsSocket::TlsSocket():
 m_Socket(INVALID_SOCKET)
 {}
 
-}}
+}

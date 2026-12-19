@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace Network {
-	namespace Udp {
+namespace Network::Udp {
 
 
 //============
@@ -48,4 +47,4 @@ private:
 	UdpSocket();
 };
 
-}}
+}

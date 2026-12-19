@@ -19,8 +19,7 @@
 // Namespace
 //===========
 
-namespace Graphics {
-	namespace Direct2D {
+namespace Graphics::Direct2D {
 
 
 //=================
@@ -52,4 +51,4 @@ private:
 	ComPointer<IWICImagingFactory2> m_Factory;
 };
 
-}}
+}

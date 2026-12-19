@@ -19,8 +19,7 @@
 // Namespace
 //===========
 
-namespace Graphics {
-	namespace Direct2D {
+namespace Graphics::Direct2D {
 
 
 //========
@@ -117,4 +116,4 @@ ErrorHelper::ThrowIfFailed(hr);
 CoCreateInstance(CLSID_WICImagingFactory2, 0, CLSCTX_INPROC_SERVER, __uuidof(IWICImagingFactory2), (VOID**)m_Factory.AddressOf());
 }
 
-}}
+}

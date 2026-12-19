@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace Resources {
-	namespace Strings {
+namespace Resources::Strings {
 
 
 //=======
@@ -45,4 +44,4 @@ const STRING STR_FILE_SAVE[]=
 	{ LNG::None, nullptr }
 	};
 
-}}
+}

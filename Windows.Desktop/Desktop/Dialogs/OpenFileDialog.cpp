@@ -25,8 +25,7 @@ using namespace UI;
 // Namespace
 //===========
 
-namespace Desktop {
-	namespace Dialogs {
+namespace Desktop::Dialogs {
 
 
 //========
@@ -68,4 +67,4 @@ if(!GetOpenFileName(&ofn))
 return String::Create(file_path);
 }
 
-}}
+}

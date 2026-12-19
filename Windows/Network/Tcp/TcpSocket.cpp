@@ -19,8 +19,7 @@
 // Namespace
 //===========
 
-namespace Network {
-	namespace Tcp {
+namespace Network::Tcp {
 
 
 //========
@@ -99,4 +98,4 @@ TcpSocket::TcpSocket():
 m_Socket(INVALID_SOCKET)
 {}
 
-}}
+}

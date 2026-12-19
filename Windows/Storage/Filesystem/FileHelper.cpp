@@ -20,8 +20,7 @@
 // Namespace
 //===========
 
-namespace Storage {
-	namespace Filesystem {
+namespace Storage::Filesystem {
 
 
 //========
@@ -208,4 +207,4 @@ BOOL FileHelper::IsAccessReadOnly(UINT acc)
 return !BitHelper::Get(acc, GENERIC_WRITE|FILE_WRITE_DATA|FILE_APPEND_DATA);
 }
 
-}}
+}

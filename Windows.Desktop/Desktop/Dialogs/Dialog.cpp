@@ -20,8 +20,7 @@ using namespace UI;
 // Namespace
 //===========
 
-namespace Desktop {
-	namespace Dialogs {
+namespace Desktop::Dialogs {
 
 
 //========
@@ -37,9 +36,9 @@ if(app_wnd)
 	EnableWindow(hwnd, false);
 	}
 Center();
-m_Status=Status::Pending;
 Overlapped::Show(SW_SHOW);
-while(m_Status==Status::Pending)
+m_Visible=true;
+while(m_Visible)
 	{
 	MSG msg;
 	GetMessage(&msg, NULL, 0, 0);
@@ -65,7 +64,7 @@ return 0;
 //============================
 
 Dialog::Dialog():
-m_Status(Status::Success)
+m_Visible(false)
 {}
 
 
@@ -79,7 +78,7 @@ switch(msg)
 	{
 	case WM_DESTROY:
 		{
-		m_Status=Status::Success;
+		m_Visible=false;
 		break;
 		}
 	case WM_KEYDOWN:
@@ -130,4 +129,4 @@ rc.Bottom=rc.Top+height;
 Move(rc);
 }
 
-}}
+}

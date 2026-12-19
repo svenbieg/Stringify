@@ -18,8 +18,7 @@
 // Namespace
 //===========
 
-namespace Network {
-	namespace Tcp {
+namespace Network::Tcp {
 
 
 //========
@@ -84,4 +83,4 @@ m_RemoteAddress(remote_ip),
 m_Socket(sock)
 {}
 
-}}
+}

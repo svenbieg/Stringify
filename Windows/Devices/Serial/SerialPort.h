@@ -17,8 +17,7 @@
 // Namespace
 //===========
 
-namespace Devices {
-	namespace Serial {
+namespace Devices::Serial {
 
 
 //===========
@@ -75,4 +74,4 @@ private:
 	HANDLE m_File;
 };
 
-}}
+}

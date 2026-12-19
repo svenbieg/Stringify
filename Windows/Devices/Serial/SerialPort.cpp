@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace Devices {
-	namespace Serial {
+namespace Devices::Serial {
 
 
 //==================
@@ -102,4 +101,4 @@ if(m_File==NULL)
 	throw DeviceNotReadyException();
 }
 
-}}
+}

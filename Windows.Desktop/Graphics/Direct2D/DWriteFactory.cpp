@@ -20,8 +20,7 @@
 // Namespace
 //===========
 
-namespace Graphics {
-	namespace Direct2D {
+namespace Graphics::Direct2D {
 
 
 //========
@@ -64,4 +63,4 @@ ErrorHelper::ThrowIfFailed(hr);
 DWriteCreateFactory(DWRITE_FACTORY_TYPE_SHARED, __uuidof(IDWriteFactory), (IUnknown**)m_Factory.AddressOf());
 }
 
-}}
+}

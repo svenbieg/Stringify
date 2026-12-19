@@ -20,8 +20,7 @@
 // Namespace
 //===========
 
-namespace Network {
-	namespace Tls {
+namespace Network::Tls {
 
 
 //========
@@ -401,4 +400,4 @@ m_InputSize=0;
 m_MissingSize=TLS_BUF_SIZE;
 }
 
-}}
+}

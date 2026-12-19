@@ -19,8 +19,7 @@ using namespace Desktop::Dialogs;
 // Namespace
 //===========
 
-namespace UI {
-	namespace Controls {
+namespace UI::Controls {
 
 
 //========
@@ -87,4 +86,4 @@ VOID PathEdit::OnPathChanged(Handle<String> path)
 m_EditBox->Text=path;
 }
 
-}}
+}

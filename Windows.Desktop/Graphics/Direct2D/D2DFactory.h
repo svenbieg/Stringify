@@ -18,8 +18,7 @@
 // Namespace
 //===========
 
-namespace Graphics {
-	namespace Direct2D {
+namespace Graphics::Direct2D {
 
 
 //=============
@@ -48,4 +47,4 @@ private:
 	ComPointer<ID2D1Factory> m_Factory;
 };
 
-}}
+}

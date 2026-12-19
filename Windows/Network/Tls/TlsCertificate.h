@@ -16,8 +16,7 @@
 // Namespace
 //===========
 
-namespace Network {
-	namespace Tls {
+namespace Network::Tls {
 
 
 //=================
@@ -35,4 +34,4 @@ public:
 	static BOOL Add(Handle<String> HostName, CERTIFICATE const* Store, UINT StoreCount) { return false; }
 };
 
-}}
+}

@@ -9,8 +9,7 @@
 // Namespace
 //===========
 
-namespace Network {
-	namespace Udp {
+namespace Network::Udp {
 
 
 //==================
@@ -47,4 +46,4 @@ UdpMessage::UdpMessage(IP_ADDR from):
 m_From(from)
 {}
 
-}}
+}

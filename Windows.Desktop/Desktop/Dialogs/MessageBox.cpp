@@ -18,8 +18,7 @@ using namespace UI;
 // Namespace
 //===========
 
-namespace Desktop {
-	namespace Dialogs {
+namespace Desktop::Dialogs {
 
 
 //========
@@ -60,4 +59,4 @@ HWND hwnd=app_wnd? app_wnd->GetHandle(): NULL;
 return MessageBoxT(hwnd, title, msg, type);
 }
 
-}}
+}
